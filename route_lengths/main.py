@@ -37,7 +37,7 @@ def get_pairwise_distances(stops: List[Stop], shape: Shape) -> List[PairwiseDist
     for from_stop, to_stop in pairwise(stops):
         from_index = stop_indices[from_stop.stop_id]
         to_index = stop_indices[to_stop.stop_id]
-        subshape = shape[from_index:to_index]
+        subshape = shape[from_index : to_index + 1]
         distance = get_shape_length(subshape)
         distances.append(
             PairwiseDistance(
