@@ -10,14 +10,14 @@ This is code to calculate the length of MBTA routes from GTFS bundles. The outpu
             "to_station_id": "place-sougr",
             "from_station_name": "Boston College",
             "to_station_name": "South Street",
-            "distance": 0.76
+            "distance": 0.8
         },
         {
             "from_station_id": "place-sougr",
             "to_station_id": "place-chill",
             "from_station_name": "South Street",
             "to_station_name": "Chestnut Hill Avenue",
-            "distance": 0.45
+            "distance": 0.47
         },
         ...
     ],
@@ -38,6 +38,12 @@ To install dependencies:
 
 ```bash
 uv sync
+```
+
+To run the tests:
+
+```bash
+uv run pytest
 ```
 
 ## Configuring the script

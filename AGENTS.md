@@ -15,7 +15,8 @@ Guidance for AI coding agents working on route-lengths, a script that calculates
 ```bash
 uv sync                          # Python 3.14 (.python-version) + uv
 make run                         # Reads config.json, writes output.json
-uv run black route_lengths       # Format (there are no tests or CI yet)
+uv run black route_lengths       # Format (there is no CI yet)
+uv run pytest                    # Tests
 ```
 
 ## Repo notes
